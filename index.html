@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hope United | Cancer Awareness & Support</title>
+    <meta name="description" content="Join us in the fight against cancer. Get support, share your story, and spread awareness." />
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+ 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+    <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Hope<span>United</span></div>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#support">Support</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Together We Fight,<br>Together We Win</h1>
+            <p>Supporting cancer patients, survivors, and families with love, hope, and strength.</p>
+            <a href="#contact" class="btn btn-primary">Get Support Now</a>
+        </div>
+    </header>
+
+    <main>
+
+        <section id="about" class="about-section">
+            <h2>We Stand With You</h2>
+            <div class="cards-container">
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <div class="card-body">
+                        <h3>Emotional Support</h3>
+                        <p>Connect with survivors and trained counselors who truly understand your journey.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <div class="card-body">
+                        <h3>Financial Aid</h3>
+                        <p>Assistance programs to ease the burden of treatment costs and expenses.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <div class="card-body">
+                        <h3>Awareness & Education</h3>
+                        <p>Empowering communities with knowledge and early detection resources.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="support" class="support-section">
+            <h2>Why Choose Us?</h2>
+            <div class="support-grid">
+                <div class="support-item">
+                    <i class="fas fa-users"></i>
+                    <h3>Community</h3>
+                    <p>Join thousands of survivors and supporters in our network.</p>
+                </div>
+                <div class="support-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Confidential</h3>
+                    <p>Your privacy and trust are our top priorities.</p>
+                </div>
+                <div class="support-item">
+                    <i class="fas fa-phone"></i>
+                    <h3>24/7 Help</h3>
+                    <p>We're here for you, anytime you need us.</p>
+                </div>
+                <div class="support-item">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>Expert Resources</h3>
+                    <p>Access professional guidance and educational materials.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <h2>Reach Out to Us</h2>
+            <p class="contact-intro">We're here to help. Send us your message and we'll get back to you within 24 hours.</p>
+            
+            <div class="form-container">
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your full name" required />
+                        <span class="error" id="nameError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email" required />
+                        <span class="error" id="emailError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number (Optional)</label>
+                        <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="category">How can we help? *</label>
+                        <select id="category" name="category" required>
+                            <option value="">-- Select --</option>
+                            <option value="emotional">Emotional Support</option>
+                            <option value="financial">Financial Assistance</option>
+                            <option value="information">Information & Resources</option>
+                            <option value="other">Other</option>
+                        </select>
+                        <span class="error" id="categoryError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Your Message *</label>
+                        <textarea id="message" name="message" placeholder="Tell us how we can support you..." rows="6" required></textarea>
+                        <span class="error" id="messageError"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-submit">Send Message</button>
+                </form>
+
+                <div class="success-message" id="successMessage">
+                    <i class="fas fa-check-circle"></i>
+                    <strong>Thank you!</strong>
+                    <p>Your message has been received. We will get back to you within 24 hours. Stay strong!</p>
+                </div>
+
+                <div class="contact-info">
+                    <h3>Other Ways to Connect</h3>
+                    <div class="contact-details">
+                        <p><i class="fas fa-phone"></i> <strong>Phone:</strong> 1-800-XXX-XXXX</p>
+                        <p><i class="fas fa-envelope"></i> <strong>Email:</strong> aware@hopeunited.org</p>
+                        <p><i class="fas fa-map-marker-alt"></i> <strong>Address:</strong> 123 Hope Street, healing City</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 Hope United – Cancer Awareness & Support | All Rights Reserved</p>
+            <p>Made with <i class="fas fa-heart"></i> for those who need it most.</p>
+            <div class="social-links">
+                <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
